@@ -2,235 +2,106 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ملتقى سواعد شباب الغد</title>
-
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: Tahoma, Arial, sans-serif;
-      background: #f5f7f6;
-      color: #18352d;
-    }
-
-    header {
-      background: #123d32;
-      color: white;
-      padding: 20px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-
-    header h2 {
-      margin: 0;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 8px;
-    }
-
-    .hero {
-      background: linear-gradient(135deg, #123d32, #26765c);
-      color: white;
-      padding: 75px 8%;
-      text-align: center;
-    }
-
-    .hero h1 {
-      font-size: 38px;
-    }
-
-    .hero p {
-      font-size: 19px;
-      line-height: 2;
-    }
-
-    .container {
-      width: 90%;
-      max-width: 1100px;
-      margin: 35px auto;
-    }
-
-    .section-title {
-      margin: 35px 0 20px;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 18px;
-    }
-
-    .card, .panel {
-      background: white;
-      border-radius: 14px;
-      padding: 22px;
-      box-shadow: 0 3px 15px #0000000b;
-    }
-
-    .card h3 {
-      color: #17634d;
-    }
-
-    .button {
-      background: #d6a94f;
-      color: #173b30;
-      border: 0;
-      padding: 12px 22px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-weight: bold;
-    }
-
-    .form {
-      max-width: 480px;
-      margin: auto;
-    }
-
-    input {
-      width: 100%;
-      padding: 13px;
-      margin: 8px 0;
-      border: 1px solid #ddd;
-      border-radius: 8px;
-      font-size: 15px;
-    }
-
-    .form button {
-      width: 100%;
-      margin-top: 10px;
-    }
-
-    .hidden {
-      display: none;
-    }
-
-    .muted {
-      color: #718078;
-    }
-
-    #message {
-      margin-top: 12px;
-      line-height: 1.8;
-    }
-
-    footer {
-      background: #123d32;
-      color: white;
-      text-align: center;
-      padding: 25px;
-      margin-top: 60px;
-    }
-
-    @media(max-width: 600px) {
-      .hero h1 {
-        font-size: 27px;
-      }
-
-      header {
-        justify-content: center;
-        text-align: center;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ملتقى سواعد شباب الغد</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f5f7f6;color:#18352d}
+header{background:#123d32;color:white;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+header h2{margin:0}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none}
+.hero{background:linear-gradient(135deg,#123d32,#26765c);color:white;text-align:center;padding:75px 8%}
+.hero h1{font-size:38px}
+.hero p{font-size:19px;line-height:2}
+.container{width:90%;max-width:1100px;margin:35px auto}
+.section-title{margin:35px 0 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card,.panel{background:white;border-radius:14px;padding:22px;box-shadow:0 3px 15px #0000000b}
+.card h3{color:#17634d}
+.button{background:#d6a94f;color:#173b30;border:0;padding:13px 22px;border-radius:8px;cursor:pointer;font-weight:bold}
+.form{max-width:500px;margin:auto}
+input{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:8px;font-size:15px}
+.form button{width:100%;margin-top:10px}
+.hidden{display:none}
+.muted{color:#718078}
+#message{line-height:1.8}
+footer{background:#123d32;color:white;text-align:center;padding:25px;margin-top:60px}
+@media(max-width:600px){.hero h1{font-size:27px}header{justify-content:center;text-align:center}}
+</style>
 </head>
-
 <body>
 
 <header>
   <h2>سواعد شباب الغد</h2>
-
   <nav>
     <a href="#home">الرئيسية</a>
+    <a href="#about">من نحن</a>
     <a href="#programs">البرامج</a>
     <a href="#events">الفعاليات</a>
-    <a href="#login">حسابي</a>
+    <a href="#login">بوابة الشباب</a>
   </nav>
 </header>
 
 <section class="hero" id="home">
   <h1>ملتقى سواعد شباب الغد</h1>
-
-  <p>
-    ملتقى شبابي مجتمعي يهدف إلى بناء جيل واعٍ ومبادر،
-    وتمكين الشباب وتعزيز مشاركتهم في تنمية المجتمع.
-  </p>
-
-  <a href="#login">
-    <button class="button">انضم إلينا</button>
-  </a>
+  <p>ملتقى شبابي مجتمعي يهدف إلى بناء جيل واعٍ ومبادر، وتمكين الشباب وتعزيز مشاركتهم في تنمية المجتمع.</p>
+  <a href="#login"><button class="button">انضم إلينا</button></a>
 </section>
 
 <main class="container">
 
-  <section id="programs">
-    <h2 class="section-title">برامجنا</h2>
-    <div class="cards" id="programList">
-      <div class="card">جاري تحميل البرامج...</div>
-    </div>
-  </section>
+<section id="about">
+  <h2 class="section-title">من نحن</h2>
+  <div class="panel">
+    ملتقى سواعد شباب الغد مساحة شبابية مجتمعية مستقلة، تسعى إلى تمكين الشباب، وتنمية قدراتهم، وتعزيز دورهم في المشاركة المجتمعية وصناعة المبادرات والتغيير الإيجابي.
+  </div>
+</section>
 
-  <section id="events">
-    <h2 class="section-title">الفعاليات القادمة</h2>
-    <div class="cards" id="eventList">
-      <div class="card">جاري تحميل الفعاليات...</div>
-    </div>
-  </section>
+<section id="programs">
+  <h2 class="section-title">برامجنا</h2>
+  <div class="cards" id="programList">
+    <div class="card">سيتم عرض البرامج هنا</div>
+  </div>
+</section>
 
-  <section id="announcements">
-    <h2 class="section-title">آخر الإعلانات</h2>
-    <div class="cards" id="announcementList">
-      <div class="card">جاري تحميل الإعلانات...</div>
-    </div>
-  </sectionconst SUPABASE_URL = "https://ezhmkvwqxyxnszvtpmnnv.supabase.co";
-const SUPABASE_KEY = "const SUPABASE_URL = "https://ezhmkvwqxyxnszvtpmnnv.supabase.co";
-const SUPABASE_KEY = "ضع_مفتاح_النشر_العام_الذي_نسخته_هنا";";>
+<section id="events">
+  <h2 class="section-title">الفعاليات القادمة</h2>
+  <div class="cards" id="eventList">
+    <div class="card">سيتم عرض الفعاليات هنا</div>
+  </div>
+</section>
 
-  <section id="login" class="panel form">
-    <h2>بوابة الشباب</h2>
+<section id="announcements">
+  <h2 class="section-title">آخر الإعلانات</h2>
+  <div class="cards" id="announcementList">
+    <div class="card">سيتم عرض الإعلانات هنا</div>
+  </div>
+</section>
 
-    <p class="muted">
-      سجل حسابك أو ادخل إلى حسابك الحالي.
-    </p>
+<section id="login" class="panel form">
+  <h2>بوابة الشباب</h2>
+  <p class="muted">أنشئ حسابك أو سجل الدخول إلى حسابك.</p>
 
-    <div id="authForms">
-      <input id="fullName" placeholder="الاسم الكامل">
-      <input id="phone" placeholder="رقم الهاتف">
-      <input id="email" type="email" placeholder="البريد الإلكتروني">
-      <input id="password" type="password" placeholder="كلمة المرور">
+  <div id="authForms">
+    <input id="fullName" placeholder="الاسم الكامل">
+    <input id="phone" placeholder="رقم الهاتف">
+    <input id="email" type="email" placeholder="البريد الإلكتروني">
+    <input id="password" type="password" placeholder="كلمة المرور">
 
-      <button class="button" onclick="signUp()">
-        إنشاء حساب جديد
-      </button>
+    <button class="button" id="signupBtn">إنشاء حساب جديد</button>
+    <button class="button" id="loginBtn" style="background:#e7eee9">تسجيل الدخول</button>
+  </div>
 
-      <button class="button"
-        onclick="signIn()"
-        style="background:#e7eee9">
-        تسجيل الدخول
-      </button>
-    </div>
+  <div id="account" class="hidden">
+    <h3>أهلاً بك في ملتقى سواعد شباب الغد</h3>
+    <p id="userEmail"></p>
+    <button class="button" id="logoutBtn">تسجيل الخروج</button>
+  </div>
 
-    <div id="account" class="hidden">
-      <h3>أهلاً بك في ملتقى سواعد شباب الغد</h3>
-      <p id="userEmail"></p>
-
-      <button class="button" onclick="signOut()">
-        تسجيل الخروج
-      </button>
-    </div>
-
-    <p id="message"></p>
-  </section>
+  <p id="message"></p>
+</section>
 
 </main>
 
@@ -240,199 +111,192 @@ const SUPABASE_KEY = "ضع_مفتاح_النشر_العام_الذي_نسخته_
 </footer>
 
 <script type="module">
+import { createClient } from
+"https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
 
-  import { createClient } from
-    "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+// ضع بيانات مشروعك هنا
+const SUPABASE_URL = "ضع_رابط_مشروعك_هنا";
+const SUPABASE_KEY = "ضع_مفتاح_النشر_العام_هنا";
 
-  // بيانات الربط من مشروع سوبابيس
-  const SUPABASE_URL = "ضع_رابط_مشروعك_هنا";
-  const SUPABASE_KEY = "ضع_مفتاح_النشر_العام_هنا";
+const message = document.getElementById("message");
 
-  const client = createClient(
-    SUPABASE_URL,
-    SUPABASE_KEY
-  );
+let client = null;
 
-  window.signUp = async function () {
-    const fullName = document.getElementById("fullName").value.trim();
-    const phone = document.getElementById("phone").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const password = document.getElementById("password").value;
-    const message = document.getElementById("message");
+if (
+  SUPABASE_URL.startsWith("https://") &&
+  SUPABASE_KEY.startsWith("sb_publishable_")
+) {
+  client = createClient(SUPABASE_URL, SUPABASE_KEY);
+} else {
+  message.textContent = "الموقع جاهز، وبانتظار إضافة بيانات الربط.";
+}
 
-    if (!fullName || !email || !password) {
-      message.textContent =
-        "يرجى تعبئة الاسم والبريد الإلكتروني وكلمة المرور";
-      return;
-    }
+function showMessage(text) {
+  message.textContent = text;
+}
 
-    if (SUPABASE_URL.includes("ضع_") ||
-        SUPABASE_KEY.includes("ضع_")) {
-      message.textContent =
-        "بيانات الربط لم تتم إضافتها بعد";
-      return;
-    }
+async function signUp() {
+  if (!client) return showMessage("بيانات الربط غير مكتملة.");
 
-    message.textContent = "جاري إنشاء الحساب...";
+  const fullName = document.getElementById("fullName").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
 
-    const { error } = await client.auth.signUp({
-      email,
-      password,
-      options: {
-        data: {
-          full_name: fullName,
-          phone: phone
-        }
-      }
-    });
-
-    message.textContent = error
-      ? "تعذر إنشاء الحساب: " + error.message
-      : "تم إرسال طلب إنشاء الحساب. افحص بريدك الإلكتروني إذا طُلب تأكيده.";
-  };
-
-  window.signIn = async function () {
-    const email = document.getElementById("email").value.trim();
-    const password = document.getElementById("password").value;
-    const message = document.getElementById("message");
-
-    message.textContent = "جاري تسجيل الدخول...";
-
-    const { error } = await client.auth.signInWithPassword({
-      email,
-      password
-    });
-
-    message.textContent = error
-      ? "تعذر تسجيل الدخول: " + error.message
-      : "تم تسجيل الدخول بنجاح";
-  };
-
-  window.signOut = async function () {
-    await client.auth.signOut();
-  };
-
-  async function updateAccount() {
-    const { data } = await client.auth.getSession();
-    const session = data.session;
-
-    document.getElementById("authForms")
-      .classList.toggle("hidden", !!session);
-
-    document.getElementById("account")
-      .classList.toggle("hidden", !session);
-
-    if (session) {
-      document.getElementById("userEmail").textContent =
-        session.user.email;
-    }
+  if (!fullName || !email || password.length < 8) {
+    return showMessage("اكتب الاسم والبريد وكلمة مرور من 8 أحرف على الأقل.");
   }
+
+  showMessage("جاري إنشاء الحساب...");
+
+  const { error } = await client.auth.signUp({
+    email,
+    password,
+    options: {
+      data: { full_name: fullName, phone: phone }
+    }
+  });
+
+  showMessage(error ? error.message : "تم إنشاء الطلب. افحص بريدك الإلكتروني لتأكيد الحساب إذا طُلب منك ذلك.");
+}
+
+async function signIn() {
+  if (!client) return showMessage("بيانات الربط غير مكتملة.");
+
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+
+  showMessage("جاري تسجيل الدخول...");
+
+  const { error } = await client.auth.signInWithPassword({
+    email,
+    password
+  });
+
+  showMessage(error ? error.message : "تم تسجيل الدخول بنجاح.");
+  await updateAccount();
+}
+
+async function signOut() {
+  if (!client) return;
+  await client.auth.signOut();
+  await updateAccount();
+  showMessage("تم تسجيل الخروج.");
+}
+
+async function updateAccount() {
+  if (!client) return;
+
+  const { data } = await client.auth.getSession();
+  const session = data.session;
+
+  document.getElementById("authForms").classList.toggle("hidden", !!session);
+  document.getElementById("account").classList.toggle("hidden", !session);
+
+  document.getElementById("userEmail").textContent =
+    session ? session.user.email : "";
+}
+
+function addCard(container, titleText, descriptionText, extraText = "") {
+  const card = document.createElement("div");
+  card.className = "card";
+
+  const title = document.createElement("h3");
+  title.textContent = titleText || "بدون عنوان";
+
+  const description = document.createElement("p");
+  description.textContent = descriptionText || "";
+
+  card.append(title, description);
+
+  if (extraText) {
+    const extra = document.createElement("p");
+    extra.textContent = extraText;
+    card.append(extra);
+  }
+
+  container.append(card);
+}
+
+async function loadPrograms() {
+  const container = document.getElementById("programList");
+  const { data, error } = await client
+    .from("programs")
+    .select("title,description")
+    .eq("status", "active");
+
+  container.replaceChildren();
+
+  if (error || !data || data.length === 0) {
+    container.textContent = "لا توجد برامج منشورة حالياً.";
+    return;
+  }
+
+  data.forEach(item =>
+    addCard(container, item.title, item.description)
+  );
+}
+
+async function loadEvents() {
+  const container = document.getElementById("eventList");
+  const { data, error } = await client
+    .from("events")
+    .select("title,description,venue,start_at")
+    .eq("status", "published")
+    .order("start_at", { ascending: true });
+
+  container.replaceChildren();
+
+  if (error || !data || data.length === 0) {
+    container.textContent = "لا توجد فعاليات منشورة حالياً.";
+    return;
+  }
+
+  data.forEach(item => {
+    const date = item.start_at
+      ? new Date(item.start_at).toLocaleString("ar-PS")
+      : "";
+
+    addCard(container, item.title, item.description,
+      [date, item.venue].filter(Boolean).join(" - "));
+  });
+}
+
+async function loadAnnouncements() {
+  const container = document.getElementById("announcementList");
+  const { data, error } = await client
+    .from("announcements")
+    .select("title,body")
+    .eq("status", "published");
+
+  container.replaceChildren();
+
+  if (error || !data || data.length === 0) {
+    container.textContent = "لا توجد إعلانات منشورة حالياً.";
+    return;
+  }
+
+  data.forEach(item =>
+    addCard(container, item.title, item.body)
+  );
+}
+
+document.getElementById("signupBtn").addEventListener("click", signUp);
+document.getElementById("loginBtn").addEventListener("click", signIn);
+document.getElementById("logoutBtn").addEventListener("click", signOut);
+
+if (client) {
+  await updateAccount();
+  await Promise.all([
+    loadPrograms(),
+    loadEvents(),
+    loadAnnouncements()
+  ]);
 
   client.auth.onAuthStateChange(() => {
     updateAccount();
   });
-
-  async function loadCards(table, elementId, fields, status) {
-    const container = document.getElementById(elementId);
-
-    const { data, error } = await client
-      .from(table)
-      .select(fields)
-      .eq("status", status);
-
-    if (error) {
-      container.textContent = "تعذر تحميل البيانات حالياً";
-      return;
-    }
-
-    if (!data || data.length === 0) {
-      container.textContent = "لا توجد بيانات منشورة حالياً";
-      return;
-    }
-
-    container.replaceChildren();
-
-    data.forEach(item => {
-      const card = document.createElement("div");
-      card.className = "card";
-
-      const title = document.createElement("h3");
-      title.textContent = item.title || "بدون عنوان";
-
-      const description = document.createElement("p");
-      description.textContent = item.description || item.body || "";
-
-      card.append(title, description);
-      container.appendChild(card);
-    });
-  }
-
-  async function loadEvents() {
-    const container = document.getElementById("eventList");
-
-    const { data, error } = await client
-      .from("events")
-      .select("title,description,venue,start_at")
-      .eq("status", "published")
-      .order("start_at", { ascending: true });
-
-    if (error || !data || data.length === 0) {
-      container.textContent = "لا توجد فعاليات منشورة حالياً";
-      return;
-    }
-
-    container.replaceChildren();
-
-    data.forEach(event => {
-      const card = document.createElement("div");
-      card.className = "card";
-
-      const title = document.createElement("h3");
-      title.textContent = event.title;
-
-      const description = document.createElement("p");
-      description.textContent = event.description || "";
-
-      const date = document.createElement("p");
-      date.textContent = event.start_at
-        ? new Date(event.start_at).toLocaleString("ar-PS")
-        : "";
-
-      const venue = document.createElement("p");
-      venue.textContent = event.venue || "";
-
-      card.append(title, description, date, venue);
-      container.appendChild(card);
-    });
-  }
-
-  async function loadContent() {
-    await Promise.all([
-      loadCards("programs", "programList",
-        "title,description", "active"),
-
-      loadEvents(),
-
-      loadCards("announcements", "announcementList",
-        "title,body", "published")
-    ]);
-  }
-
-  if (!SUPABASE_URL.includes("ضع_") &&
-      !SUPABASE_KEY.includes("ضع_")) {
-    loadContent();
-    updateAccount();
-  } else {
-    document.getElementById("programList").textContent =
-      "سيتم عرض البرامج بعد إعداد الربط";
-
-    document.getElementById("eventList").textContent =
-      "سيتم عرض الفعاليات بعد إعداد الربط";
-
-    document.getElementById("announcementList").textContent =
-      "سيتم عرض الإعلانات بعد إعداد الربط";
-  }
-
+}
 </script>
 
 </body>
